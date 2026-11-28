@@ -122,7 +122,7 @@ export default function About() {
 						<span className="text-black font-medium">
 							Modern Web Ecosystems and Enterprise Architectures
 						</span>
-						. A Informatics Engineering graduate from{" "}
+						. An Informatics Engineering graduate from{" "}
 						<span className="text-black font-medium">
 							Universitas Islam Negeri Sunan Gunung Djati Bandung
 						</span>
