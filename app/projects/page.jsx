@@ -6,9 +6,9 @@ import Button from "@/components/Button";
 import Image from "next/image";
 
 // images
-import Intervyou1 from "@/public/image/projects/web/intervyou/intervyou-1.png";
-import Intervyou2 from "@/public/image/projects/web/intervyou/intervyou-2.jpeg";
-import Intervyou3 from "@/public/image/projects/web/intervyou/intervyou-3.webp";
+import Highlight1 from "@/public/image/projects/ai-arraudy-digital/placeholder-1.webp";
+import Highlight2 from "@/public/image/projects/ai-arraudy-digital/placeholder-2.webp";
+import Highlight3 from "@/public/image/projects/ai-arraudy-digital/placeholder-3.webp";
 import ProjectAll from "@/public/image/projects.png";
 
 import Hr from "@/components/Hr";
@@ -46,7 +46,7 @@ export default function Page() {
 							className="relative bg-slate-300 rounded-sm h-[400px] md:h-[600px] w-[80vw] md:w-[30vw] grayscale hover:grayscale-0 ">
 							<Image
 								src={ProjectAll}
-								alt="Alvalens"
+								alt="Nizam"
 								fill
 								placeholder="blur"
 								className="object-cover"
@@ -84,7 +84,7 @@ export default function Page() {
 				<div className="mt-10 flex flex-col justify-start items-center w-full pl-10 md:pl-32">
 					<div className="flex justify-center items-center flex-col my-5 self-start ">
 						<Hr variant="long"></Hr>
-						<h1 className="text-3xl font-bold mt-3">Hightlight</h1>
+						<h1 className="text-3xl font-bold mt-3">Highlight</h1>
 					</div>
 				</div>
 				<div className="relative w-screen mx-auto container gap-4 px-10 grid grid-cols-1 md:grid-cols-2 mb-10">
@@ -100,8 +100,8 @@ export default function Page() {
 									}}
 									className="relative w-full h-full shadow-lg">
 									<Image
-										src={Intervyou1}
-										alt="Alvalens"
+										src={Highlight1}
+										alt="AI Arraudy Digital"
 										fill
 										placeholder="blur"
 										className="rat object-cover"
@@ -124,8 +124,8 @@ export default function Page() {
 									transition={{ delay: 0.3 }}
 									className="relative w-full h-full shadow-lg ">
 									<Image
-										src={Intervyou3}
-										alt="Alvalens"
+										src={Highlight3}
+										alt="AI Arraudy Digital"
 										fill
 										placeholder="blur"
 										className="object-cover"
@@ -151,8 +151,8 @@ export default function Page() {
 									}}
 									className="relative w-full h-full shadow-lg">
 									<Image
-										src={Intervyou2}
-										alt="Alvalens"
+										src={Highlight2}
+										alt="AI Arraudy Digital"
 										fill
 										placeholder="blur"
 										className="object-cover"
@@ -177,29 +177,21 @@ export default function Page() {
 							type: "spring",
 						}}>
 						<h2 className="text-2xl font-bold tracking-wider mb-3">
-							Intervyou AI
+							AI Arraudy Digital
 						</h2>
 						<p className="text-gray-600 text-justify title text-lg">
-							AI Based interview Preparation Website created to help fresh
-							graduates and job seekers prepare for interviews and optimize
-							their CV through AI-powered features. The website is built using
-							Next.js, TypeScript, Tailwind CSS, Shadcn UI, Prisma, and MySQL
-							(TiDB). This website can comprehensively analyze the user&apos;s
-							interview performance by providing a analysis of the user&apos;s
-							answer, gesture, and material recommendation to improve the user&apos;s
-							interview skills.
+							A multi-agent &quot;AI company&quot; workspace. An AI Managing
+							Director takes instructions from the CEO, breaks them into
+							subtasks, and routes them to seven independent AI divisions
+							(Business, Creative, Technology, Data, Sales, Customer Success, and
+							Finance) that communicate through versioned APIs. Progress and
+							executive reports are shown in a 3D virtual office built with
+							Next.js and React Three Fiber, with Python and FastAPI services
+							powered by the Claude API.
 						</p>{" "}
 						<div className="mt-3">
 							<Button variation="primary">
-								<Link href="projects/intervyou">More</Link>
-							</Button>
-							<Button variation="secondary">
-								<a
-									href="https://www.intervyou.me"
-									target="_blank"
-									rel="noopener noreferrer">
-									Preview
-								</a>
+								<Link href="projects/ai-arraudy-digital">More</Link>
 							</Button>
 						</div>
 					</motion.div>

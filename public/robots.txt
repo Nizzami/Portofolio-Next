@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://www.alvalens.my.id
+Host: https://nizam.my.id
 
 # Sitemaps
-Sitemap: https://www.alvalens.my.id/sitemap.xml
+Sitemap: https://nizam.my.id/sitemap.xml

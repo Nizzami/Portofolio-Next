@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Card from "./spotify/card";
 import { motion } from "framer-motion";
-import Me1 from "@/public/image/me1.jpg";
-import Me2 from "@/public/image/me2.jpg";
-import Me3 from "@/public/image/me3.jpg";
+import Me1 from "@/public/image/me1.jpeg";
+import Me2 from "@/public/image/me2.jpeg";
+import Me3 from "@/public/image/me3.jpeg";
 import Hr from "@/components/Hr";
 
 function Title() {
@@ -111,7 +111,7 @@ export default function About() {
 						type: "spring",
 					}}>
 					<h2 className="text-2xl font-bold tracking-wider mb-3">
-						Alvalen Shafelbilyunazra
+						Nizzami Ramdhan Arraudy
 					</h2>
 					<p className="text-gray-600 text-justify title text-lg leading-relaxed">
 						I am a{" "}
@@ -122,9 +122,9 @@ export default function About() {
 						<span className="text-black font-medium">
 							Modern Web Ecosystems and Enterprise Architectures
 						</span>
-						. A Computer Science graduate from{" "}
+						. An Informatics Engineering graduate from{" "}
 						<span className="text-black font-medium">
-							Universitas Negeri Malang
+							Universitas Islam Negeri Sunan Gunung Djati Bandung
 						</span>
 						, my professional journey is defined by high-stakes
 						projects, ranging from robust government-scale
@@ -152,7 +152,7 @@ export default function About() {
 						</span>{" "}
 						while leading the technical vision as{" "}
 						<span className="text-black font-medium">
-							Founder & CTO of Intervyou
+							Founder & CTO of Arraudy Digital
 						</span>
 						, spanning multi-agent pipelines and RAG
 						architectures. I remain dedicated to delivering
