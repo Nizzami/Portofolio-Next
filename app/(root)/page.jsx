@@ -13,7 +13,7 @@ import { FullPageWrapper, Section, useFullPage } from "@nizam/react-fullpage-sna
 // components
 import Button from "@/components/Button";
 import Me from "@/public/image/nizam-front.webp";
-import MeAbout from "@/public/image/me2.jpg";
+import MeAbout from "@/public/image/me2.jpeg";
 import Setup from "@/public/image/setup.jpg";
 import ProjectAll from "@/public/image/projects.png";
 import Hr from "@/components/Hr";
