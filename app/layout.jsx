@@ -28,7 +28,7 @@ export const metadata = {
 	title: "Nizam | Portofolio",
 
 	description:
-		"Nizam, Product-Minded Software Engineer specializing in Next.js, Spring Boot, and AI Solutions. Founder & CTO of Intervyou.",
+		"Nizam, Product-Minded Software Engineer specializing in Next.js, Spring Boot, and AI Solutions.",
 
 	author: "Nizzami Ramdhan Arraudy",
 	siteUrl: "https://nizam.my.id",
@@ -41,7 +41,7 @@ export const metadata = {
 		"nizzami ramdhan arraudy",
 		"nizam portofolio",
 		"nizam software engineer",
-		"intervyou",
+		"ai arraudy digital",
 	],
 
 	openGraph: {
@@ -67,10 +67,6 @@ const jsonLd = {
 	name: "Nizzami Ramdhan Arraudy",
 	url: "https://nizam.my.id",
 	jobTitle: "Full Stack Software Engineer",
-	worksFor: [
-		{ "@type": "Organization", name: "Vouch Technology" },
-		{ "@type": "Organization", name: "Intervyou" },
-	],
 	alumniOf: {
 		"@type": "CollegeOrUniversity",
 		name: "Universitas Islam Negeri Sunan Gunung Djati Bandung",
