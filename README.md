@@ -1,6 +1,4 @@
-# Alvalens Portfolio
-
-![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=aleph-discord-bot.visitor-badge)
+# Nizam Portfolio
 
 Personal portfolio website built with Next.js 15, featuring fullpage scrolling, Framer Motion animations, and Tailwind CSS. The site showcases projects from a JSON data source and includes Spotify integration, real-time chat, and structured SEO.
 
@@ -23,7 +21,7 @@ Personal portfolio website built with Next.js 15, featuring fullpage scrolling, 
 - **Framework:** Next.js 15 (App Router)
 - **Styling:** Tailwind CSS
 - **Animations:** Framer Motion
-- **Scrolling:** @alvalens/react-fullpage-snap
+- **Scrolling:** @nizam/react-fullpage-snap (local workspace package, forked from @alvalens/react-fullpage-snap)
 - **Fonts:** Poppins, Jost (self-hosted via next/font)
 - **Analytics:** Vercel Analytics
 - **Deployment:** Vercel
@@ -38,8 +36,8 @@ Personal portfolio website built with Next.js 15, featuring fullpage scrolling, 
 ### Installation
 
 ```bash
-git clone https://github.com/Alvalens/Alvalens-porto-2-nextJs.git
-cd Alvalens-porto-2-nextJs
+git clone https://github.com/Nizzami/Portofolio-Next.git
+cd Portofolio-Next
 pnpm install
 ```
 
@@ -48,10 +46,14 @@ pnpm install
 Copy `.env.example` to `.env.local` and fill in the values:
 
 ```
-NEXT_PUBLIC_SPOTIFY_CLIENT_ID=
-NEXT_PUBLIC_SPOTIFY_CLIENT_SECRET=
-NEXT_PUBLIC_SPOTIFY_REFRESH_TOKEN=
+SPOTIFY_CLIENT_ID=
+SPOTIFY_CLIENT_SECRET=
+SPOTIFY_REFRESH_TOKEN=
+NEXT_PUBLIC_INTELLITICKS_CLIENT_ID=
+NEXT_PUBLIC_SITE_URL=https://nizam.my.id
 ```
+
+The Spotify credentials are read only on the server (`app/api/spotify`). Never prefix them with `NEXT_PUBLIC_`, or they will be shipped to the browser. The chat widget only loads when `NEXT_PUBLIC_INTELLITICKS_CLIENT_ID` is set.
 
 For Spotify API setup, see [leerob.io/blog/spotify-api-nextjs](https://leerob.io/blog/spotify-api-nextjs).
 
@@ -109,7 +111,7 @@ Email and social links (GitHub, Instagram, LinkedIn, Discord).
 
 ### Chat Widget
 
-Update the Intelliticks script in `components/Chat.jsx` with your own widget code.
+Set `NEXT_PUBLIC_INTELLITICKS_CLIENT_ID` to your own Intelliticks client ID. Leave it empty to disable the widget.
 
 ### Project Data
 
@@ -118,6 +120,10 @@ Edit `json/data.json` to add or modify projects. See [CLAUDE.md](CLAUDE.md) for 
 ## Contributing
 
 Contributions are welcome! If you find any issues or have suggestions, feel free to open an issue or submit a pull request.
+
+## Credits
+
+This site is a fork of [Alvalens-porto-2-nextJs](https://github.com/Alvalens/Alvalens-porto-2-nextJs) by Alvalen Shafelbilyunazra, released under GPL-3.0.
 
 ## Inspiration
 
@@ -128,4 +134,5 @@ Contributions are welcome! If you find any issues or have suggestions, feel free
 
 This project is licensed under the GPL-3.0 License — see the [LICENSE](LICENSE) file for details.
 
-Copyright (C) 2025 Alvalen Shafelbilyunazra
+Copyright (C) 2025 Alvalen Shafelbilyunazra (original work)
+Copyright (C) 2025 Nizzami Ramdhan (modifications)

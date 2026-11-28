@@ -1,5 +1,6 @@
-// Copyright (C) 2025 Alvalen Bilyunazra
-// This file is part of Nizam-porto-2-nextJs.
+// Copyright (C) 2025 Alvalen Bilyunazra (original work)
+// Copyright (C) 2025 Nizzami Ramdhan (modifications)
+// This file is part of nizam-portfolio-website.
 // Licensed under the GNU GPL v3.0. See LICENSE for details.
 
 "use client";
@@ -11,7 +12,7 @@ import { FullPageWrapper, Section, useFullPage } from "@nizam/react-fullpage-sna
 
 // components
 import Button from "@/components/Button";
-import Me from "@/public/image/alvalen-front.webp";
+import Me from "@/public/image/nizam-front.webp";
 import MeAbout from "@/public/image/me2.jpg";
 import Setup from "@/public/image/setup.jpg";
 import ProjectAll from "@/public/image/projects.png";
@@ -366,8 +367,8 @@ const MyPage = () => {
 								delay: 0.3,
 								type: "spring",
 							}}>
-							<a href="mailto:Alvalen.shafel04@gmail.com?subject=Hello&body=Hello Nizam,">
-								alvalen.shafel04@gmail.com
+							<a href="mailto:nizzamiramdhan@gmail.com?subject=Hello&body=Hello Nizam,">
+								nizzamiramdhan@gmail.com
 							</a>
 						</motion.p>
 						{/* icons */}

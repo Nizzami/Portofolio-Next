@@ -24,31 +24,29 @@ const jost = Jost({
 });
 
 export const metadata = {
-	metadataBase: new URL("https://www.alvalens.my.id"),
+	metadataBase: new URL("https://nizam.my.id"),
 	title: "Nizam | Portofolio",
 
 	description:
 		"Nizam, Product-Minded Software Engineer specializing in Next.js, Spring Boot, and AI Solutions. Founder & CTO of Intervyou.",
 
 	author: "Nizzami Ramdhan Arraudy",
-	siteUrl: "https://www.alvalens.my.id",
+	siteUrl: "https://nizam.my.id",
 	applicationName: "Nizam",
 
 	keywords: [
-		"alvalens",
-		"alvalen",
-		"alvalen shafel",
-		"shafel",
-		"alvalen shafelbilyunazra",
-		"alvalen shafel bilyunazra",
-		"bloodfallen",
-		"alvalen porto",
-		"alvalen um",
+		"nizam",
+		"nizzami",
+		"nizzami ramdhan",
+		"nizzami ramdhan arraudy",
+		"nizam portofolio",
+		"nizam software engineer",
+		"intervyou",
 	],
 
 	openGraph: {
 		type: "website",
-		url: "https://www.alvalens.my.id",
+		url: "https://nizam.my.id",
 		title: "Nizam | Portofolio",
 		siteName: "Nizam | Portofolio",
 		description: "My name is Nizam, This is my portofolio website.",
@@ -66,8 +64,8 @@ export const metadata = {
 const jsonLd = {
 	"@context": "https://schema.org",
 	"@type": "Person",
-	name: "Alvalen Shafelbilyunazra",
-	url: "https://www.alvalens.my.id",
+	name: "Nizzami Ramdhan Arraudy",
+	url: "https://nizam.my.id",
 	jobTitle: "Full Stack Software Engineer",
 	worksFor: [
 		{ "@type": "Organization", name: "Vouch Technology" },

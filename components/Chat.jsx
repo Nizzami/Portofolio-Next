@@ -1,10 +1,12 @@
-// components/Intelliticks.js
 "use client"
 import { useEffect } from "react";
 
 // Component for Intelliticks chat widget
+const CLIENT_ID = process.env.NEXT_PUBLIC_INTELLITICKS_CLIENT_ID;
+
 const Chat = () => {
 	useEffect(() => {
+		if (!CLIENT_ID) return;
 		const loadChat = () => {
 			if (window.iticks) return;
 			(function (I, L, T, i, c, k, s) {
@@ -24,7 +26,7 @@ const Chat = () => {
 				document,
 				"script",
 				"https://app.intelliticks.com",
-				"u3cWw3sDpdKexqXCY_c",
+				CLIENT_ID,
 				{}
 			);
 		};

@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import getNowPlayingItem from "./fetch";
 import PlayingAnimation from "./animation";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSpotify } from "@fortawesome/free-brands-svg-icons";
@@ -11,9 +10,12 @@ const Card = () => {
 
 useEffect(() => {
 	const fetchData = async () => {
-		const results = await Promise.all([getNowPlayingItem()]);
-		console.log(results);
-		setResult(results[0]);
+		try {
+			const response = await fetch("/api/spotify");
+			setResult(response.ok ? await response.json() : { isPlaying: false });
+		} catch {
+			setResult({ isPlaying: false });
+		}
 		setLoading(false);
 	};
 	fetchData(); // Fetch data immediately on component mount
@@ -59,6 +61,7 @@ useEffect(() => {
 									<a
 										href={result.songUrl ? encodeURI(result.songUrl) : "#"}
 										target="_blank"
+										rel="noopener noreferrer"
 										className="block font-semibold w-full truncate text-blue-500">
 										{result.title}
 									</a>
