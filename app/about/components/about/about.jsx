@@ -122,9 +122,9 @@ export default function About() {
 						<span className="text-black font-medium">
 							Modern Web Ecosystems and Enterprise Architectures
 						</span>
-						. A Computer Science graduate from{" "}
+						. A Informatics Engineering graduate from{" "}
 						<span className="text-black font-medium">
-							Universitas Negeri Malang
+							Universitas Islam Negeri Sunan Gunung Djati Bandung
 						</span>
 						, my professional journey is defined by high-stakes
 						projects, ranging from robust government-scale
@@ -152,7 +152,7 @@ export default function About() {
 						</span>{" "}
 						while leading the technical vision as{" "}
 						<span className="text-black font-medium">
-							Founder & CTO of Intervyou
+							Founder & CTO of Arraudy Digital
 						</span>
 						, spanning multi-agent pipelines and RAG
 						architectures. I remain dedicated to delivering
